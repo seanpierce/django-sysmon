@@ -1,0 +1,15 @@
+{% extends "admin/index.html" %}
+
+{% block bodyclass %}
+    {{ block.super }} django-sysmon-index
+{% endblock %}
+
+{% block extrahead %}
+    {{ block.super }}
+    {% include "django_sysmon/assets.html" %}
+{% endblock %}
+
+{% block content %}
+    {% include "django_sysmon/panel.html" %}
+    {{ block.super }}
+{% endblock %}
